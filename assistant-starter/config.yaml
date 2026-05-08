@@ -1,0 +1,7 @@
+# Minimal OpenClaw config for AAaaS template
+client_name: "Acme Corp"
+workflow:
+  - email_triage
+  - calendar_sync
+# Add any additional environment variables here
+# Example: OPENAI_API_KEY: "your-key"
